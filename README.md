@@ -6,9 +6,9 @@ Un skill pour agents (Claude Code et compatibles) qui fabrique des vidéos longu
 
 ## Installer
 
-```
-git clone https://github.com/P-Essonam/civilisation-3d ~/.claude/skills/civilisation-3d
-```
+Téléchargez-le gratuitement sur [WithMax](https://www.withmax.xyz/fr/civilisation-3d), décompressez-le, renommez le dossier en `civilisation-3d` et placez-le dans `~/.claude/skills/`.
+
+*Download it for free on [WithMax](https://www.withmax.xyz/civilisation-3d), unzip it, rename the folder to `civilisation-3d` and put it in `~/.claude/skills/`.*
 
 Puis dites à votre agent : « Fais-moi une vidéo civilisation 3D de 5 minutes sur 10 marins contre 10 000 pirates. »
 
