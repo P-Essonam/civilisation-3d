@@ -1,6 +1,6 @@
 # Plans
 
-`shots.js` contient tous les plans. Le `kit/shots.js` de départ montre la forme d'un plan, `exemple/shots.js` 27 plans finis : copie le plan le plus proche de ce que tu veux, puis change-le.
+`shots.js` contient tous les plans. Le `kit/shots.js` de départ montre la forme d'un plan : copie le plus proche de ce que tu veux, puis change-le.
 
 Tout est une **fonction pure de `t`** : place chaque chose à partir du temps, sans mémoire d'une image à l'autre et sans `Math.random` (`rng(graine)`). C'est ce qui permet de recalculer un seul plan.
 
@@ -44,9 +44,11 @@ Objets : `campfire torch lantern flame smoke rain snow sparks boat bear TREE PAL
 
 Les ombres couvrent `size` autour de `center` : ajuste-les au cadre, petit pour un gros plan.
 
+Le kit contient les lieux des premiers jours. La référence en montre bien d'autres : village, ville, rue, champ, intérieur, vallée vue du ciel, bateau, engin, chien. Quand l'histoire en demande un, modélise-le au niveau de la planche correspondante avant d'écrire les plans qui s'y passent, puis range-le dans `kit/decors.js`.
+
 ## Étiquettes
 
-`ov:(d,t)=>d.badge('g','GÉNIES','10',W.cam,V(x,y,z),âge)` au-dessus d'un personnage ; `null,[.5,.16]` à la place de la caméra et du point pour une position à l'écran. Couleur : `'g'` orange, `'c'` vert, `'f'` rouge, ou `['#clair','#foncé']`. Courte, une ou deux par lieu, à chaque changement de population. `DATE` affiche le jour ou l'année.
+Écrites dans la langue de la vidéo. `ov:(d,t)=>d.badge('g','GÉNIES','10',W.cam,V(x,y,z),âge)` au-dessus d'un personnage ; `null,[.5,.16]` à la place de la caméra et du point pour une position à l'écran. Couleur : `'g'` orange, `'c'` vert, `'f'` rouge, ou `['#clair','#foncé']`. Courte, une ou deux par lieu, à chaque changement de population. `DATE` affiche le jour ou l'année.
 
 ## Défauts
 
@@ -58,10 +60,11 @@ Chacun a déjà été vu ; cherche-les un par un sur chaque image :
 - des pieds enfoncés ou flottants : relis la hauteur du sol à cet endroit ;
 - deux personnages l'un dans l'autre, une main qui traverse un objet ;
 - une foule clairsemée ou alignée comme une grille ;
+- un cadre vide : sujet plus petit que dans la référence, sol nu, rien au premier plan ; rapproche la caméra et ajoute du monde ;
 - une image sans sujet clair en une seconde, ou presque pareille à la précédente ;
 - une zone brûlée par `bloom` (0,15 le jour, 0,3 à 0,45 la nuit) ;
 - un objet récurrent qui change de forme ou de couleur entre deux plans.
 
 ## Rythme
 
-`rendu.mjs` annonce la moyenne et le plan le plus long : vise 3 à 5 s de moyenne et 6 s au plus, sauf pour un grand moment voulu.
+La référence tient 4,6 s de moyenne, la moitié des plans sous 3,6 s. `rendu.mjs` annonce la moyenne et le plan le plus long : vise 3 à 5 s de moyenne et 6 s au plus, sauf pour un grand moment voulu.

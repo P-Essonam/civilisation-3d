@@ -16,15 +16,19 @@ Il faut Node 22+, Python 3 avec numpy, ffmpeg, Chrome, et [uv](https://docs.astr
 
 Clés facultatives, dans un fichier `.env` de votre projet : `ELEVENLABS_API_KEY` (voix, payant ; une voix gratuite sur le PC existe aussi) et `FREESOUND_API_KEY` (sons, gratuite).
 
+## Langues
+
+Le skill demande la langue de la vidéo. Avec ElevenLabs : toutes celles du service. Avec la voix gratuite : français, anglais, espagnol, allemand, italien, portugais, néerlandais.
+
+## Commentaires
+
+Les versions de travail se commentent sur [Vimanda](https://vimanda.com/), à l'instant précis de la vidéo.
+
 ## Contenu
 
 - `SKILL.md` : les étapes, de la question de départ à la vidéo livrée
-- `references/` : écrire le script, faire la voix, composer les plans, mixer le son
+- `reference/` : la vidéo de référence, décrite et mesurée, avec l'outil qui la télécharge et compare nos images aux siennes
+- `guides/` : écrire le script, faire la voix, composer les plans, mixer le son
 - `kit/` : le moteur, les décors et les outils, avec une mini-démo de 13 s
-- `exemple/` : un épisode complet de 1 min 30 (script, chronologie, 27 plans, sons)
 
-## Voir l'exemple
-
-Copiez `kit/` puis `exemple/` dans un même dossier, `npm install`, puis `node rendu.mjs images`.
-
-Les vidéos de ce genre doivent leur idée à [cette vidéo](https://www.youtube.com/watch?v=S4MAxIC-gE0) ; le code, les personnages et les textes d'ici sont originaux. Les sons ne sont pas inclus : ils se téléchargent depuis Freesound (CC0).
+La référence est [cette vidéo](https://www.youtube.com/watch?v=S4MAxIC-gE0) ; elle se télécharge depuis YouTube et n'est pas incluse ici. Le code, les personnages et les textes d'ici sont originaux. Les sons ne sont pas inclus : ils se téléchargent depuis Freesound (CC0).

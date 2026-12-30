@@ -2,7 +2,7 @@
 
 ## Structure
 
-La référence donne la méthode ; les phrases, les épreuves et les gags sont à inventer.
+La référence donne la méthode (son déroulé minute par minute est dans [REFERENCE.md](../reference/REFERENCE.md), ses mots dans `reference/media/texte.txt`) ; les phrases, les épreuves et les gags sont à inventer.
 
 1. **Départ direct.** Les deux camps et les deux planètes sont posés en moins de 15 s, sans introduction.
 2. **La règle.** Ce qui frappe une planète frappe l'autre, à la même seconde. Seuls les habitants changent.
@@ -25,9 +25,11 @@ Selon la durée : 1 à 3 min, une seule journée (parties 1 à 3, puis la chute)
 
 ## Format
 
-Environ 180 mots par minute, pauses comprises : 270 mots pour 1 min 30, 1 800 pour 10 min.
+Environ 180 mots par minute en français, 160 en anglais, pauses comprises : 270 mots français pour 1 min 30, 1 800 pour 10 min. Dans une autre langue, l'outil de voix donne le débit mesuré : ajuste après les premières lignes.
 
-`script.json` : `title`, `langue` (`fr`, `en`...) et `lines`. Une ligne = une à trois phrases sur un même lieu :
+Écris directement dans la langue choisie, avec ses expressions et ses gags, plutôt que de traduire.
+
+`script.json` : `title`, `langue` (code à deux lettres : `fr`, `en`, `es`...) et `lines`. Une ligne = une à trois phrases sur un même lieu :
 
 - `id` : un mot unique, sert à accrocher les plans et les sons ;
 - `text` : ce qui est dit, nombres en toutes lettres ;
