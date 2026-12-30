@@ -1,0 +1,126 @@
+{
+ "title": "10 génies contre 10 000 hommes des cavernes : jour 1",
+ "langue": "fr",
+ "lines": [
+  {
+   "id": "land",
+   "text": "Dix génies viennent d'atterrir sur une planète vide. Elle est toute à eux.",
+   "after": 0.5,
+   "say": "[warm storyteller, amused] Dix génies viennent d'atterrir sur une planète vide. [smug] Elle est toute à eux."
+  },
+  {
+   "id": "second",
+   "text": "Mais derrière le soleil, il y a une deuxième Terre. Même océan. Mêmes montagnes.",
+   "after": 0.35,
+   "say": "[mysterious] Mais derrière le soleil, il y a une deuxième Terre. Même océan. Mêmes montagnes."
+  },
+  {
+   "id": "crowd",
+   "text": "Et celle-là, elle appartient à dix mille hommes des cavernes.",
+   "after": 0.6,
+   "say": "[dramatic] Et celle-là, elle appartient à dix mille hommes des cavernes."
+  },
+  {
+   "id": "rule",
+   "text": "Ce qui frappe l'une frappe l'autre. Mêmes vagues, même météo, même seconde.",
+   "after": 0.5,
+   "say": "[serious] Ce qui frappe l'une frappe l'autre. Mêmes vagues, même météo, même seconde."
+  },
+  {
+   "id": "math",
+   "text": "Jour un. Les génies calculent le bois qu'il leur faut pour la nuit. Trois cent six bâtons. Ils en ont deux.",
+   "after": 0.7,
+   "say": "[confident] Jour un. Les génies calculent le bois qu'il leur faut pour la nuit. Trois cent six bâtons. [deadpan] Ils en ont deux."
+  },
+  {
+   "id": "none",
+   "text": "Maintenant, zéro.",
+   "after": 0.45,
+   "say": "[deadpan] Maintenant, zéro."
+  },
+  {
+   "id": "wave",
+   "text": "La même vague trempe dix mille hommes des cavernes. Eux, ils sont morts de rire.",
+   "after": 0.5,
+   "say": "[amused] La même vague trempe dix mille hommes des cavernes. Eux, ils sont morts de rire."
+  },
+  {
+   "id": "list",
+   "text": "Les génies remontent la plage et font une liste. Les hommes des cavernes, eux, ont juste faim.",
+   "after": 0.3,
+   "say": "[matter-of-fact] Les génies remontent la plage et font une liste. [amused] Les hommes des cavernes, eux, ont juste faim."
+  },
+  {
+   "id": "dam",
+   "text": "Alors trois mille d'entre eux s'assoient dans la rivière. La rivière s'arrête. Pas les poissons.",
+   "after": 0.6,
+   "say": "[impressed] Alors trois mille d'entre eux s'assoient dans la rivière. La rivière s'arrête. [amused] Pas les poissons."
+  },
+  {
+   "id": "fires",
+   "text": "À la nuit tombée, cinquante feux brûlent sur la rive, et tout le monde a bien mangé.",
+   "after": 0.3,
+   "say": "[warm] À la nuit tombée, cinquante feux brûlent sur la rive, et tout le monde a bien mangé."
+  },
+  {
+   "id": "crab",
+   "text": "Les génies ont une lanterne, et un demi-crabe chacun.",
+   "after": 0.6,
+   "say": "[deadpan] Les génies ont une lanterne, et un demi-crabe chacun."
+  },
+  {
+   "id": "storm",
+   "text": "Puis l'orage arrive. Sur les deux planètes en même temps.",
+   "after": 0.4,
+   "say": "[tense] Puis l'orage arrive. Sur les deux planètes en même temps."
+  },
+  {
+   "id": "boat",
+   "text": "Les génies retournent leur bateau et se glissent dessous. Problème réglé.",
+   "after": 0.4,
+   "say": "[calm] Les génies retournent leur bateau et se glissent dessous. [smug] Problème réglé."
+  },
+  {
+   "id": "dying",
+   "text": "Les hommes des cavernes n'ont pas de bateau. Cinquante feux. Vingt. Quatre. Un.",
+   "after": 0.4,
+   "say": "[worried] Les hommes des cavernes n'ont pas de bateau. Cinquante feux. Vingt. Quatre. [quietly] Un."
+  },
+  {
+   "id": "girl",
+   "text": "Une fille attrape la dernière flamme, et court vers la colline.",
+   "after": 0.4,
+   "say": "[urgent] Une fille attrape la dernière flamme, et court vers la colline."
+  },
+  {
+   "id": "cave",
+   "text": "Là-haut, il y a une grotte. Il y fait chaud. C'est sec. Et quelque chose y dort.",
+   "after": 0.8,
+   "say": "[hopeful] Là-haut, il y a une grotte. Il y fait chaud. C'est sec. [whispering] Et quelque chose y dort."
+  },
+  {
+   "id": "quiet",
+   "text": "Alors trois cents personnes passent la nuit à ne faire aucun, mais alors aucun bruit.",
+   "after": 0.7,
+   "say": "[whispering] Alors trois cents personnes passent la nuit à ne faire aucun, mais alors aucun bruit."
+  },
+  {
+   "id": "dry",
+   "text": "Au matin, une Terre a dix personnes au sec, et une liste.",
+   "after": 0.3,
+   "say": "[warm] Au matin, une Terre a dix personnes au sec, et une liste."
+  },
+  {
+   "id": "wet",
+   "text": "L'autre en a dix mille trempées, et un seul feu que plus personne ne laissera s'éteindre.",
+   "after": 0.5,
+   "say": "[moved, proud] L'autre en a dix mille trempées, et un seul feu que plus personne ne laissera s'éteindre."
+  },
+  {
+   "id": "end",
+   "text": "Voilà pour le jour un. Plus que dix mille ans.",
+   "after": 2.0,
+   "say": "[warm] Voilà pour le jour un. [amused] Plus que dix mille ans."
+  }
+ ]
+}

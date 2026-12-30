@@ -1,0 +1,4 @@
+// node vimanda.mjs <video.mp4> : pistes (voix, plans) et notes de reprise pour la page Vimanda, a lancer avant la commande d'envoi
+import fs from 'fs';const D=process.argv[2]+'.vimanda',rd=f=>JSON.parse(fs.readFileSync(f,'utf8'));fs.mkdirSync(D,{recursive:true});
+fs.writeFileSync(D+'/timeline.json',JSON.stringify({tracks:[{name:'Voix',clips:rd('timeline.json').lines.map((l,i)=>({start:l.start,end:l.end,label:l.text,src:`script.json, ligne ${i}`,words:l.words}))},{name:'Plans',clips:rd('plans.json').map(p=>({start:p.t0,end:p.t1,label:p.titre,src:'shots.js, titre '+p.titre}))}]}));
+fs.writeFileSync(D+'/project.json',JSON.stringify({root:process.cwd().replace(/\\/g,'/'),exclude:['node_modules','out','rendu','images','.env','*.log'],include:[],notes:'Projet civilisation-3d. npm install. Voix : voix.mjs / voix_locale.py. Sons : node sounds.mjs puis python cues.py. Images et video : node rendu.mjs images|test|final. Cles lues dans un .env non joint.'}));console.log(D);
