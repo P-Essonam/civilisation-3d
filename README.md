@@ -4,7 +4,11 @@ An agent skill (Claude Code and compatible agents) that makes long 16:9 3D video
 
 ## Install
 
-Download it for free from [Vimanda](https://vimanda.com/skills/claude-code-3d-video), unzip it, and put the `civilisation-3d` folder in `~/.claude/skills/`.
+```
+npx skills add P-Essonam/civilisation-3d
+```
+
+Or download it from [Vimanda](https://vimanda.com/skills/claude-code-3d-video), unzip it, and put the `civilisation-3d` folder in `~/.claude/skills/`. The page also explains how the skill works, what it needs and how long a render takes.
 
 Then tell your agent: "Make me a 5-minute 3D civilization video about 10 sailors vs 10,000 pirates."
 
