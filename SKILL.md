@@ -1,87 +1,87 @@
 ---
 name: civilisation-3d
-description: Civilisation 3D - fabrique une vidéo longue 16:9 où deux camps affrontent les mêmes épreuves sur deux planètes jumelles (« 10 génies contre 10 000 hommes des cavernes »), du script à la vidéo 1080p, calculée sur le PC avec three.js. À utiliser pour créer une vidéo de ce genre (survival / civilization simulation, « X vs Y »), pour corriger ou reprendre un de ces projets, ou pour ajouter un décor, un personnage ou un costume au kit.
+description: Makes a long 16:9 3D video where two sides face the same trials on twin planets ("10 geniuses vs 10,000 cavemen"), from the script to the 1080p file, rendered on this computer with three.js. Use it to create a video of this kind (survival / civilization simulation, "X vs Y"), to fix or continue one of these projects, or to add a set, a character or a costume to the kit.
 ---
 
-La **référence** est https://www.youtube.com/watch?v=S4MAxIC-gE0 (31 min, plus de 600 000 vues). [reference/REFERENCE.md](reference/REFERENCE.md) la décrit et la mesure ; `reference/reference.mjs` la télécharge. Chaque étape est jugée contre elle : même méthode, même niveau, texte et images toujours originaux.
+The **reference** is https://www.youtube.com/watch?v=S4MAxIC-gE0 (31 min, more than 700,000 views). [reference/REFERENCE.md](reference/REFERENCE.md) describes and measures it; `reference/reference.mjs` downloads it. Every step is judged against it: same method, same level, always original words and pictures.
 
-Le travail avance par **validations** : la personne approuve le script, la voix, les images, puis la vidéo. Avant de montrer quoi que ce soit, passe le contrôle qualité de l'étape, corrige, repasse-le ; montre seulement ce qui tient face à la référence. Parle dans la langue de la personne.
+The work moves forward by **approvals**: the person approves the script, the voice, the images, then the video. Before you show anything, run the quality check of the step, fix, run it again; only show what holds up next to the reference. Speak the person's language.
 
-## 0. Cadrer
+## 0. Frame the video
 
-Demande en une fois :
+Ask in one go:
 
-- le sujet : les deux camps et ce qui les oppose ;
-- la durée ;
-- la langue de la vidéo : français, anglais, espagnol, ou une autre. Pose la question même si la réponse semble évidente : la personne peut te parler français et vouloir une vidéo en anglais. Le script, la voix et les étiquettes à l'écran suivent tous cette langue ;
-- la voix : sa propre clé ElevenLabs, ou une voix gratuite sur le PC (7 langues, voir [guides/voix.md](guides/voix.md)).
+- the subject: the two sides, and what sets them apart;
+- the length;
+- the language of the video: English, French, Spanish, or another one. Ask even if the answer looks obvious: the person may talk to you in one language and want the video in another. The script, the voice and the labels on screen all follow it;
+- the voice: their own ElevenLabs key, or a free voice on the computer (7 languages, see [guides/voice.md](guides/voice.md)).
 
-Tout le reste a une valeur par défaut : 16:9, 1080p, sans sous-titres.
+Everything else has a default: 16:9, 1080p, no subtitles.
 
-Crée le projet dans un nouveau dossier : copie le contenu de `kit/`, puis `npm install`. Il faut Node 22+, Python 3 avec numpy, ffmpeg et Chrome ; `uv` pour la voix locale. Le kit contient une mini-démo de 13 s que ton projet remplace. Les clés vont dans un `.env` que la personne remplit elle-même.
+Create the project in a new folder: copy the content of `kit/`, then `npm install`. It needs Node 22+, Python 3 with numpy, ffmpeg and Chrome; `uv` for the local voice. The kit contains a 13-second mini demo that your project replaces. The keys go in a `.env` that the person fills in themselves.
 
-Si `reference/media/` n'existe pas encore, lance `node reference/reference.mjs` depuis ce skill. Lis la fiche et ouvre au moins les planches 00, 02, 07, 12, 18 et 21 : c'est le niveau visé.
+If `reference/media/` does not exist yet, run `node reference/reference.mjs` from this skill. Read the description and open at least sheets 00, 02, 07, 12, 18 and 21: that is the level to reach.
 
-**Fini quand** les quatre réponses sont connues, `npm install` a réussi et tu as vu la référence.
+**Done when** the four answers are known, `npm install` worked and you have seen the reference.
 
 ## 1. Script
 
-Lis [guides/script.md](guides/script.md), écris `script.json`, contrôle-le avec sa liste, puis montre le texte seul.
+Read [guides/script.md](guides/script.md), write `script.json`, check it with its list, then show the text alone.
 
-**Fini quand** la personne a approuvé le texte.
+**Done when** the person has approved the text.
 
-## 2. Voix
+## 2. Voice
 
-Lis [guides/voix.md](guides/voix.md). Fais écouter 3 ou 4 voix sur les premières lignes, puis génère toute la voix dans celle choisie. La pose crée `timeline.json` : l'instant de chaque mot, d'où viennent toutes les coupes.
+Read [guides/voice.md](guides/voice.md). Let the person hear 3 or 4 voices on the first lines, then make the whole voice with the chosen one. Placing it creates `timeline.json`: the time of each word, where every cut comes from.
 
-**Fini quand** la personne a approuvé la voix entière. Une ligne retouchée après cette étape déplace les plans qui la suivent.
+**Done when** the person has approved the whole voice. A line changed after this step moves the shots that follow it.
 
-## 3. Plans
+## 3. Shots
 
-Lis [guides/plans.md](guides/plans.md) et écris `shots.js` : environ 16 plans par minute, chacun accroché à un mot. `node rendu.mjs images` sort une image par plan, une planche et la durée de rendu estimée.
+Read [guides/shots.md](guides/shots.md) and write `shots.js`: about 16 shots a minute, each one hooked to a word. `node render.mjs images` gives one image per shot, a contact sheet and the estimated render time.
 
-Pour une vidéo de plus de 5 min, avance par chapitres de 2 à 3 min.
+For a video longer than 5 min, work in chapters of 2 to 3 min.
 
-## 4. Contrôler les images
+## 4. Check the images
 
-Ouvre chaque image à sa taille, pas seulement la planche, et passe la liste « Défauts » de [guides/plans.md](guides/plans.md). Pour un plan qui bouge, regarde aussi son début et sa fin (`node rendu.mjs images 12.1,14.8`).
+Open each image at full size, not only the contact sheet, and go through the "Defects" list of [guides/shots.md](guides/shots.md). For a shot that moves, look at its start and its end too (`node render.mjs images 12.1,14.8`).
 
-Puis compare : pour chaque type de plan de la vidéo, choisis la seconde qui lui ressemble dans la fiche et lance `reference.mjs comparer`. Ouvre le résultat et réponds pour chaque paire : le sujet se lit-il aussi vite, le cadre est-il aussi rempli, la lumière aussi belle, les objets aussi détaillés ? Un seul non : corrige le plan et recompare.
+Then compare: for each type of shot in the video, pick the second that looks like it in the description and run `reference.mjs compare`. Open the result and answer for each pair: does the subject read as fast, is the frame as full, is the light as beautiful, are the objects as detailed? A single no: fix the shot and compare again.
 
-**Fini quand** chaque plan a été ouvert, qu'aucun défaut ne reste, que chaque comparaison tient, et que la personne a approuvé la planche.
+**Done when** every shot has been opened, no defect is left, every comparison holds, and the person has approved the contact sheet.
 
-## 5. Rendu test 720p
+## 5. 720p test render
 
-Annonce la durée estimée par l'étape 3, puis lance `node rendu.mjs test` en arrière-plan. Tout se calcule sur le PC de la personne. Un rendu interrompu reprend où il en était, et seuls les plans modifiés sont recalculés.
+Announce the time estimated by step 3, then run `node render.mjs test` in the background. Everything is computed on the person's computer. A render that stops picks up where it left off, and only the changed shots are rendered again.
 
-**Fini quand** l'outil annonce le bon nombre d'images et aucun passage noir ou figé que tu n'aies voulu, et que des images de `out/test.mp4` tiennent encore à côté de la référence.
+**Done when** the tool reports the right number of images and no black or frozen part that you did not want, and images from `out/test.mp4` still hold up next to the reference.
 
-## 6. Musique et bruitages
+## 6. Music and sound effects
 
-Lis [guides/son.md](guides/son.md). Remplis `sons.json` et `cues.py`, puis `node sounds.mjs`, `python cues.py`, et de nouveau `node rendu.mjs test` : il reprend toutes les images et change le son.
+Read [guides/sound.md](guides/sound.md). Fill in `sounds.json` and `cues.py`, then `node sounds.mjs`, `python cues.py`, and `node render.mjs test` again: it reuses every image and changes the sound.
 
-**Fini quand** chaque action importante a son bruit, que la musique change avec l'émotion, et que `cues.py` donne la voix environ 10 dB au-dessus du fond, sans alerte.
+**Done when** each important action has its sound, the music changes with the emotion, and `cues.py` puts the voice about 10 dB above the background, without a warning.
 
-## 7. Commentaires sur Vimanda
+## 7. Comments on Vimanda
 
-[Vimanda](https://vimanda.com/) montre la vidéo sur une page où la personne et son équipe commentent aux instants précis. Si son outil n'est pas connecté, propose à la personne de le connecter depuis https://vimanda.com/. Ensuite : `node vimanda.mjs out/test.mp4`, puis `prepare_version` et la commande qu'il renvoie. Donne-lui l'adresse de la page, lis ses commentaires, corrige ce qu'elle demande, rends (`--de 41 --a 48` limite aux plans de ce passage), renvoie une version. Si elle préfère s'en passer, donne-lui `out/test.mp4` et prends ses remarques avec leur minute.
+[Vimanda](https://vimanda.com/) shows the video on a page where the person and their team comment on exact moments. If its tool is not connected, offer to connect it from https://vimanda.com/. Then: `node vimanda.mjs out/test.mp4`, followed by `prepare_version` and the command it returns. Give the address of the page, read the comments, fix what they ask for, render (`--from 41 --to 48` keeps to the shots of that part), send a new version. If the person prefers to do without it, give them `out/test.mp4` and take their notes with the times.
 
-Chaque correction suit la section « Le skill apprend ».
+Every fix follows the section "The skill learns".
 
-**Fini quand** la personne a approuvé la vidéo.
+**Done when** the person has approved the video.
 
-## 8. Vidéo finale
+## 8. Final video
 
-`node rendu.mjs final` (1080p ; environ deux fois plus long que le test ; sur une carte graphique intégrée, compte 15 min de calcul par minute de vidéo). Regarde une dizaine d'images de `out/final.mp4` réparties sur la durée, puis livre le fichier et, sur Vimanda, `mark_final`.
+`node render.mjs final` (1080p; about twice as long as the test; on an integrated graphics card, count 15 to 20 min of rendering per minute of video). Look at about ten images of `out/final.mp4` spread over its length, then deliver the file and, on Vimanda, call `mark_final`.
 
-**Fini quand** le contrôle de l'outil est bon, le fichier est livré et le skill est à jour.
+**Done when** the tool's check is good, the file is delivered and the skill is up to date.
 
-## Le skill apprend
+## The skill learns
 
-À chaque correction demandée, corrige la vidéo, puis la cause dans ce dossier, pour que la même erreur ne revienne dans aucune vidéo :
+For each fix the person asks for, fix the video, then its cause in this folder, so that the same mistake never comes back in any video:
 
-- un défaut du moteur ou d'un outil : corrige le fichier dans `kit/` ;
-- une règle qui manquait : ajoute une ligne dans la référence concernée, ou précise celle qui existe ;
-- un décor, un costume ou un accessoire réussi : range-le dans `kit/decors.js` ou `kit/engine.js`.
+- a defect of the engine or of a tool: fix the file in `kit/`;
+- a missing rule: add a line to the guide it belongs to, or sharpen the one that exists;
+- a good set, costume or prop: store it in `kit/sets.js` or `kit/engine.js`.
 
-Après un changement du kit, `node rendu.mjs images` dans une copie neuve doit encore passer. Le goût d'une personne (sa voix, ses couleurs, son humour) reste dans son projet. Le skill reste générique : ni clé, ni chemin de dossier personnel, ni nom, ni fichier de voix.
+After a change to the kit, `node render.mjs images` must still pass in a fresh copy. The taste of one person (their voice, their colours, their humour) stays in their project. The skill stays generic: no key, no personal folder path, no name, no voice file.

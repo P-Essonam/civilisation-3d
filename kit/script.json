@@ -1,9 +1,9 @@
 {
  "title": "Mini demo",
- "langue": "fr",
+ "language": "en",
  "lines": [
-  {"id": "froid", "text": "Cette nuit, la neige tombe sur les deux planètes.", "after": 0.4, "say": "[mysterious] Cette nuit, la neige tombe sur les deux planètes."},
-  {"id": "genies", "text": "Dix génies allument un seul feu. Il leur reste onze bûches.", "after": 0.5, "say": "[serious] Dix génies allument un seul feu. [deadpan] Il leur reste onze bûches."},
-  {"id": "foule", "text": "Dix mille hommes des cavernes se serrent. Personne n'a froid. Sauf un.", "after": 0.8, "say": "[amused] Dix mille hommes des cavernes se serrent. Personne n'a froid. [deadpan] Sauf un."}
+  {"id": "cold", "text": "Tonight, snow is falling on both planets.", "after": 0.4, "say": "[mysterious] Tonight, snow is falling on both planets."},
+  {"id": "geniuses", "text": "Ten geniuses light a single fire. They have eleven logs left.", "after": 0.5, "say": "[serious] Ten geniuses light a single fire. [deadpan] They have eleven logs left."},
+  {"id": "crowd", "text": "Ten thousand cavemen huddle together. Nobody is cold. Except one.", "after": 0.8, "say": "[amused] Ten thousand cavemen huddle together. Nobody is cold. [deadpan] Except one."}
  ]
 }

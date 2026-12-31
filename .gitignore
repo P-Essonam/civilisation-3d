@@ -4,6 +4,6 @@ __pycache__/
 audio/
 images/
 out/
-rendu/
-plans.json
+render/
+shots.json
 reference/media/

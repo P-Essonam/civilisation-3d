@@ -1,34 +1,34 @@
 # civilisation-3d
 
-Un skill pour agents (Claude Code et compatibles) qui fabrique des vidéos longues 16:9 où deux camps affrontent les mêmes épreuves sur deux planètes jumelles : « 10 génies contre 10 000 hommes des cavernes ». Script, voix, plans 3D, musique, bruitages et vidéo 1080p, calculés sur votre PC avec three.js.
+An agent skill (Claude Code and compatible agents) that makes long 16:9 3D videos where two sides face the same trials on twin planets, like "10 geniuses vs 10,000 cavemen". Script, voice, 3D shots, music, sound effects and a 1080p file, all rendered on your own computer with three.js.
 
-*An agent skill that makes long 16:9 3D "X vs Y" civilization videos, from script to 1080p file, rendered on your own computer.*
+## Install
 
-## Installer
+Download it for free from [Vimanda](https://vimanda.com/skills/claude-code-3d-video), unzip it, and put the `civilisation-3d` folder in `~/.claude/skills/`.
 
-Téléchargez-le gratuitement sur [WithMax](https://www.withmax.xyz/fr/civilisation-3d), décompressez-le, renommez le dossier en `civilisation-3d` et placez-le dans `~/.claude/skills/`.
+Then tell your agent: "Make me a 5-minute 3D civilization video about 10 sailors vs 10,000 pirates."
 
-*Download it for free on [WithMax](https://www.withmax.xyz/civilisation-3d), unzip it, rename the folder to `civilisation-3d` and put it in `~/.claude/skills/`.*
+It needs Node 22+, Python 3 with numpy, ffmpeg, Chrome, and [uv](https://docs.astral.sh/uv/) for the free voice. An integrated graphics card is enough.
 
-Puis dites à votre agent : « Fais-moi une vidéo civilisation 3D de 5 minutes sur 10 marins contre 10 000 pirates. »
+Optional keys, in a `.env` file in your project: `ELEVENLABS_API_KEY` (voice, paid; there is also a free voice on your computer) and `FREESOUND_API_KEY` (sounds, free).
 
-Il faut Node 22+, Python 3 avec numpy, ffmpeg, Chrome, et [uv](https://docs.astral.sh/uv/) pour la voix gratuite. Une carte graphique intégrée suffit.
+## Languages
 
-Clés facultatives, dans un fichier `.env` de votre projet : `ELEVENLABS_API_KEY` (voix, payant ; une voix gratuite sur le PC existe aussi) et `FREESOUND_API_KEY` (sons, gratuite).
+The skill asks for the language of the video. With ElevenLabs: every language of the service. With the free voice: English, French, Spanish, German, Italian, Portuguese, Dutch.
 
-## Langues
+## Comments
 
-Le skill demande la langue de la vidéo. Avec ElevenLabs : toutes celles du service. Avec la voix gratuite : français, anglais, espagnol, allemand, italien, portugais, néerlandais.
+You comment on the working versions in [Vimanda](https://vimanda.com/), at the exact moment of the video.
 
-## Commentaires
+## Content
 
-Les versions de travail se commentent sur [Vimanda](https://vimanda.com/), à l'instant précis de la vidéo.
+- `SKILL.md`: the steps, from the first question to the delivered video
+- `reference/`: the reference video, described and measured, with the tool that downloads it and compares our images with it
+- `guides/`: write the script, make the voice, compose the shots, mix the sound
+- `kit/`: the engine, the sets and the tools, with a 13-second mini demo
 
-## Contenu
+The reference is [this video](https://www.youtube.com/watch?v=S4MAxIC-gE0) by Civilization Lab. It downloads from YouTube and is not included here. The code, the characters and the texts in this folder are original. The sounds are not included: they download from Freesound (CC0).
 
-- `SKILL.md` : les étapes, de la question de départ à la vidéo livrée
-- `reference/` : la vidéo de référence, décrite et mesurée, avec l'outil qui la télécharge et compare nos images aux siennes
-- `guides/` : écrire le script, faire la voix, composer les plans, mixer le son
-- `kit/` : le moteur, les décors et les outils, avec une mini-démo de 13 s
+## License
 
-La référence est [cette vidéo](https://www.youtube.com/watch?v=S4MAxIC-gE0) ; elle se télécharge depuis YouTube et n'est pas incluse ici. Le code, les personnages et les textes d'ici sont originaux. Les sons ne sont pas inclus : ils se téléchargent depuis Freesound (CC0).
+[MIT](LICENSE)
